@@ -176,7 +176,7 @@ FROM orders;
 
 -- 5. This is in continuation to the stored procedure for namastesql LMS. We created a stored procedure sp_manage_students to manage students.
 -- Now create a courses table manually which will have course_id , course_name and insert some records. Eample -
--- 100, SQL
+-- 100, sql
 -- 200, Python
 -- 300, Tableau
 -- on namaste sql you have option to buy combos as well which gives you access to multiple courses. 
@@ -202,7 +202,7 @@ CREATE TABLE courses
 
 INSERT INTO courses (course_id, course_name) 
 VALUES 
-    (100, 'SQL'),
+    (100, 'sql'),
     (200, 'Python'),
     (300, 'Tableau');
 
@@ -247,7 +247,7 @@ CREATE PROCEDURE sp_manage_enrollments
     @iscombo_flag CHAR(1)
 AS
 BEGIN
-    -- SET NOCOUNT ON Stops SQL Server from sending the "rows affected" message back to the client after each statement. It prevents extra result sets from interfering with SELECT statements.
+    -- SET NOCOUNT ON Stops sql Server from sending the "rows affected" message back to the client after each statement. It prevents extra result sets from interfering with SELECT statements.
     SET NOCOUNT ON;
 
     -- CASE 1: Enrolling in a Single Course
@@ -290,7 +290,7 @@ BEGIN
 END;
 
 
--- Step 1: Insert a new student (SQL generates the ID automatically)
+-- Step 1: Insert a new student (sql generates the ID automatically)
 INSERT INTO students (email_id, [name], country) VALUES ('alex@email.com', 'Alex', 'India');
 INSERT INTO students (email_id, [name], country) VALUES ('kira@email.com', 'Kira', 'UK');
 INSERT INTO students (email_id, [name], country) VALUES ('Tony.com', 'Tony', 'US');

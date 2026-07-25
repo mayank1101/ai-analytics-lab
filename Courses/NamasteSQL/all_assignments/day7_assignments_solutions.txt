@@ -77,7 +77,7 @@ we created a stored procedure sp_manage_students to manage students.
 
 Now create a courses table manually which will have course_id , course_name and insert some records.
 eg
-100, SQL
+100, sql
 200, Python
 300, Tableau
 
@@ -110,7 +110,7 @@ CREATE TABLE courses (
 );
 
 INSERT INTO courses (course_id, course_name) VALUES
-(100, 'SQL'),
+(100, 'sql'),
 (200, 'Python'),
 (300, 'Tableau');
 

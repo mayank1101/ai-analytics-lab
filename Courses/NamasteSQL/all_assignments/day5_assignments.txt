@@ -22,7 +22,7 @@ write a query to produce below output from icc_world_cup table.
 team_name, no_of_matches_played , no_of_wins , no_of_losses
 
 
-Please solve these problems. You have option to solve them in MySQL, sql server and postgres. All are free questions.
+Please solve these problems. You have option to solve them in Mysql, sql server and postgres. All are free questions.
 
 1- https://www.namastesql.com/coding-problem/38-product-reviews
 2- https://www.namastesql.com/coding-problem/61-category-sales-part-1

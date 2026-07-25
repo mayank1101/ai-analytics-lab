@@ -155,7 +155,7 @@ def get_categories():
 
 def get_product_list():
     """
-    Used in L4 to get a flat list of products
+    Used in l4 to get a flat list of products
     """
     products = get_products()
     product_list = []
@@ -166,7 +166,7 @@ def get_product_list():
 
 def get_products_and_category():
     """
-    Used in L5
+    Used in l5
     """
     products = get_products()
     products_by_category = defaultdict(list)
@@ -277,7 +277,7 @@ FotoSnap Instant Camera
 
 def get_products_from_query(user_msg):
     """
-    Code from L5, used in L8
+    Code from l5, used in L8
     """
     products_and_category = get_products_and_category()
     delimiter = "####"
@@ -321,7 +321,7 @@ def get_products_by_category(category):
 
 def get_mentioned_product_info(data_list):
     """
-    Used in L5 and L6
+    Used in l5 and l6
     """
     product_info_l = []
 
@@ -398,7 +398,7 @@ def generate_output_string(data_list):
 
 def answer_user_msg(user_msg,product_info):
     """
-    Code from L5, used in L6
+    Code from l5, used in l6
     """
     delimiter = "####"
     system_message = f"""
@@ -438,7 +438,7 @@ def create_products():
             "name": "BlueWave Gaming Laptop",
             "category": "Computers and Laptops",
             "brand": "BlueWave",
-            "model_number": "BW-GL200",
+            "model_number": "BW-Gl200",
             "warranty": "2 years",
             "rating": 4.7,
             "features": ["15.6-inch display", "16GB RAM", "512GB SSD", "NVIDIA GeForce RTX 3060"],
@@ -627,7 +627,7 @@ def create_products():
             "name": "ProGamer Racing Wheel",
             "category": "Gaming Consoles and Accessories",
             "brand": "ProGamer",
-            "model_number": "PG-RW200",
+            "model_number": "PG-Rw200",
             "warranty": "1 year",
             "rating": 4.5,
             "features": ["Force feedback", "Adjustable pedals", "Paddle shifters", "Compatible with GameSphere X"],
@@ -672,7 +672,7 @@ def create_products():
             "name": "AudioPhonic True Wireless Earbuds",
             "category": "Audio Equipment",
             "brand": "AudioPhonic",
-            "model_number": "AP-TW20",
+            "model_number": "AP-Tw20",
             "warranty": "1 year",
             "rating": 4.4,
             "features": ["True wireless", "Bluetooth 5.0", "Touch controls", "18-hour battery life"],
@@ -728,7 +728,7 @@ def create_products():
             "name": "FotoSnap Mirrorless Camera",
             "category": "Cameras and Camcorders",
             "brand": "FotoSnap",
-            "model_number": "FS-ML100",
+            "model_number": "FS-Ml100",
             "warranty": "1 year",
             "rating": 4.6,
             "features": ["20.1MP sensor", "4K video", "3-inch touchscreen", "Interchangeable lenses"],

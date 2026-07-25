@@ -1,6 +1,6 @@
 # AI & Analytics Lab
 
-A portfolio and learning archive covering artificial intelligence, machine learning, deep learning, computer vision, natural language processing, data analytics, MLOps, and SQL.
+A portfolio and learning archive covering artificial intelligence, machine learning, deep learning, computer vision, natural language processing, data analytics, MLOps, and sql.
 
 The repository combines completed projects with the coursework, assignments, certificates, datasets, and reference material that supported them. It is organized as an archive of independent projects and notebooks rather than a single installable application.
 
@@ -10,26 +10,26 @@ The repository combines completed projects with the coursework, assignments, cer
 | --- | --- |
 | [the-aiml-playbook/](the-aiml-playbook/) | Applied portfolio work: 10 deep learning, computer vision, and NLP projects from Udacity. |
 | [the-analytics-mosaic/](the-analytics-mosaic/) | Applied portfolio work: 10 exploratory data analysis and visualization case studies from DataCamp. |
-| [Courses/](Courses/) | Course notebooks, assignments, certificates, and reference material from Coursera, DeepLearning.AI, Udacity, and DataCamp. Also includes the 9-module `NamasteSQL` learning track. See the [course catalog](Courses/README.md). |
+| [Courses/](Courses/) | Course notebooks, assignments, certificates, and reference material from coursera, deeplearning.ai, Udacity, and DataCamp. Also includes the 9-module `namastesql` learning track. See the [course catalog](Courses/readme.md). |
 
 ```text
 Mayank-AI-Analytics-Lab/
 ├── Courses/
-│   ├── Coursera/
-│   ├── DeepLearning.AI/
-│   ├── NamasteSQL/
+│   ├── coursera/
+│   ├── deeplearning.ai/
+│   ├── namastesql/
 │   ├── datacamp/
 │   ├── datascience_Cheat_Sheets/
 │   ├── others/
 │   └── udacity/
 ├── the-aiml-playbook/
-│   ├── Project - Automatic Image Captioning/
+│   ├── project-automatic-image-captioning/
 │   └── [9 other deep learning & NLP projects]
 ├── the-analytics-mosaic/
-│   ├── A Visual History of Nobel Prize Winners/
+│   ├── a-visual-history-of-nobel-prize-winners/
 │   └── [9 other data analytics projects]
 ├── LICENSE
-└── README.md
+└── readme.md
 ```
 
 ## Featured Work
@@ -41,7 +41,7 @@ Mayank-AI-Analytics-Lab/
 | [Facial Keypoint Detection](the-aiml-playbook/Project%20-%20Facial%20Key%20Point%20Detection/) | Computer vision | PyTorch CNN regression, image augmentation, Haar cascades, end-to-end face processing |
 | [Deploying a Sentiment Analysis Model](the-aiml-playbook/Project-%20Deploying%20Sentiment%20Analysis%20Model/) | NLP and deployment | PyTorch LSTM, SageMaker training and serving code, inference handlers, web client |
 | [Object Tracking and Localization](the-aiml-playbook/Project%20-%20Object%20Tracking%20and%20Localization/) | Robotics | Robot motion and sensing, landmark constraints, Graph SLAM |
-| [Credit Card Transactions Analysis](Courses/NamasteSQL/all_projects/) | SQL analytics | Business-oriented queries using aggregation, ranking, window functions, and cumulative metrics |
+| [Credit Card Transactions Analysis](Courses/namastesql/all_projects/) | sql analytics | Business-oriented queries using aggregation, ranking, window functions, and cumulative metrics |
 
 ---
 
@@ -70,27 +70,27 @@ Located under [the-analytics-mosaic/](the-analytics-mosaic/), these Python proje
 
 | Case Study | What it analyzes | Data and skills demonstrated |
 | --- | --- | --- |
-| [A Visual History of Nobel Prize Winners](the-analytics-mosaic/A%20Visual%20History%20of%20Nobel%20Prize%20Winners/) | Nobel Prize winners across year, category, country, gender, organization, and laureate attributes. | Historical EDA, grouped summaries, trend analysis, visualization-ready Nobel dataset |
-| [Analyzing Netflix Data](the-analytics-mosaic/Analyzing%20Netflix%20Data/) | Netflix titles by type, release year, country, duration, genre, and metadata. | pandas filtering, content catalog analysis, movie/TV comparison, exploratory visualization |
-| [Analyzing TV Data](the-analytics-mosaic/Analyzing%20TV%20Data/) | Super Bowl TV viewership, advertising cost, game outcomes, and halftime musicians. | Joins across multiple CSVs, sports/media analytics, viewer and ad-cost trends |
+| [a-visual-history-of-nobel-prize-winners](the-analytics-mosaic/A%20Visual%20History%20of%20Nobel%20Prize%20Winners/) | Nobel Prize winners across year, category, country, gender, organization, and laureate attributes. | Historical EDA, grouped summaries, trend analysis, visualization-ready Nobel dataset |
+| [analyzing-netflix-data](the-analytics-mosaic/Analyzing%20Netflix%20Data/) | Netflix titles by type, release year, country, duration, genre, and metadata. | pandas filtering, content catalog analysis, movie/TV comparison, exploratory visualization |
+| [analyzing-tv-data](the-analytics-mosaic/Analyzing%20TV%20Data/) | Super Bowl TV viewership, advertising cost, game outcomes, and halftime musicians. | Joins across multiple CSVs, sports/media analytics, viewer and ad-cost trends |
 | [Do Left-handed People Really Die Young?](the-analytics-mosaic/Do%20Left-handed%20People%20Really%20Die%20Young_/) | Project folder for the left-handedness case study; the checked-in dataset is the Iris dataset. | Notebook-based EDA structure, small tabular dataset exploration |
-| [Exploring the Evolution of Linux](the-analytics-mosaic/Exploring%20the%20Evolution%20of%20Linux/) | Linux git history using commit timestamps and authors. | Compressed data loading, contribution history analysis, author/activity trends |
+| [exploring-the-evolution-of-linux](the-analytics-mosaic/Exploring%20the%20Evolution%20of%20Linux/) | Linux git history using commit timestamps and authors. | Compressed data loading, contribution history analysis, author/activity trends |
 | [Name Game: Gender Prediction using Sound](the-analytics-mosaic/Name%20Game_%20Gender%20Prediction%20using%20Sound/) | Predicts likely gender patterns in names using SSA baby names, NYSIIS encodings, and children's book author names. | Phonetic encoding, name normalization, grouped probability features |
-| [TV, Halftime Shows, and the Big Game](the-analytics-mosaic/TV,%20Halftime%20Shows,%20and%20the%20Big%20Game/) | Super Bowl game, TV, and halftime performance data. | Multi-table EDA, sports analytics, event and media trend analysis |
-| [The Android App Market on Google Play](the-analytics-mosaic/The%20Android%20App%20Market%20on%20Google%20Play/) | Google Play app metadata and user review sentiment. | Data cleaning, category analysis, ratings/reviews exploration, sentiment polarity and subjectivity analysis |
-| [The GitHub History of the Scala Language](the-analytics-mosaic/The%20GitHub%20History%20of%20the%20Scala%20Language/) | Scala pull requests, changed files, contributors, and timeline history. | GitHub activity analysis, time series aggregation, contributor/file-level exploration |
+| [tv,-halftime-shows,-and-the-big-game](the-analytics-mosaic/TV,%20Halftime%20Shows,%20and%20the%20Big%20Game/) | Super Bowl game, TV, and halftime performance data. | Multi-table EDA, sports analytics, event and media trend analysis |
+| [the-android-app-market-on-google-play](the-analytics-mosaic/The%20Android%20App%20Market%20on%20Google%20Play/) | Google Play app metadata and user review sentiment. | Data cleaning, category analysis, ratings/reviews exploration, sentiment polarity and subjectivity analysis |
+| [the-github-history-of-the-scala-language](the-analytics-mosaic/The%20GitHub%20History%20of%20the%20Scala%20Language/) | Scala pull requests, changed files, contributors, and timeline history. | GitHub activity analysis, time series aggregation, contributor/file-level exploration |
 | [Who Is Drunk and When in Ames, Iowa?](the-analytics-mosaic/Who%20Is%20Drunk%20and%20When%20in%20Ames,%20Iowa_/) | Breath alcohol test results by date, hour, location, gender, and measurement values. | Time-based EDA, public safety analytics, grouping by hour/location/month |
 ---
 
 ## Technical Coverage
 
-- **Languages:** Python and SQL
+- **Languages:** Python and sql
 - **Data analysis:** pandas, NumPy, SciPy, Matplotlib, seaborn, scikit-learn, and Dask
 - **Deep learning:** PyTorch, torchvision, TensorFlow, and Keras
 - **Computer vision:** OpenCV, CNNs, transfer learning, image captioning, keypoint detection, medical imaging, and style transfer
 - **NLP and generative AI:** RNNs, LSTMs, Transformers, Hugging Face libraries, LangChain, fine-tuning, and prompt engineering
 - **Deployment and MLOps:** Amazon SageMaker, Docker, MLflow, model serving, and simple web interfaces
-- **Databases:** PostgreSQL, joins, CTEs, window functions, stored procedures, functions, indexes, SQL analytics, MongoDB, and NoSQL concepts
+- **Databases:** Postgresql, joins, CTEs, window functions, stored procedures, functions, indexes, sql analytics, MongoDB, and Nosql concepts
 
 ---
 
@@ -116,7 +116,7 @@ Some notebooks depend on external datasets, pretrained weights, API credentials,
 
 ## Archive Notes
 
-- The repository includes notebooks, source code, SQL scripts, local datasets, exported reports, trained checkpoints, and generated output.
+- The repository includes notebooks, source code, sql scripts, local datasets, exported reports, trained checkpoints, and generated output.
 - HTML and PDF exports are retained so results remain viewable when the original runtime is unavailable.
 - Large model artifacts are educational outputs and are not guaranteed to be portable across current framework versions.
 - Never add API keys, cloud credentials, or populated `.env` files to source control.

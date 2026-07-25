@@ -750,5 +750,5 @@ Field(...)               # Required field (when no default)
 
 **Generated from Pydantic Short Course Materials**
 - Lessons 2-5 notebooks
-- VTT transcripts L0-L6
+- VTT transcripts L0-l6
 - Course version: Pydantic C1
