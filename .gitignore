@@ -2,4 +2,5 @@
 /NamasteSQL/all_assignments/
 /NamasteSQL/all_projects/
 .DS_Store
-AI-Lab.code-workspace
+AI-Analytics-Lab.code-workspace
+.gitignore
