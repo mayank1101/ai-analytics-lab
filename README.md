@@ -13,7 +13,7 @@ The repository combines completed projects with the coursework, assignments, cer
 | [Courses/](Courses/) | Course notebooks, assignments, certificates, and reference material from Coursera, DeepLearning.AI, Udacity, and DataCamp. Also includes the 9-module `NamasteSQL` learning track. See the [course catalog](Courses/README.md). |
 
 ```text
-Mayank-AI-Lab/
+Mayank-AI-Analytics-Lab/
 ├── Courses/
 │   ├── Coursera/
 │   ├── DeepLearning.AI/

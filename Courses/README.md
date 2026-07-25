@@ -9,13 +9,14 @@ This directory is a personal archive of course notes, labs, assignments, capston
 | Directory | Contents |
 | --- | --- |
 | [`Coursera/`](Coursera/) | Four DeepLearning.AI programs covering TensorFlow, custom models, NLP, and generative AI. Includes weekly notebooks, assignments, quizzes, datasets, and model artifacts. |
-| [`DeepLearning.AI/`](DeepLearning.AI/) | Six short courses on prompt engineering, the ChatGPT API, LangChain, fine-tuning, and LLM pretraining. |
+| [`DeepLearning.AI/`](DeepLearning.AI/) | Eleven short courses covering prompt engineering, the ChatGPT API, LangChain, fine-tuning, LLM pretraining, transformers attention, LLM evaluation, agentic memory, Pydantic workflows, and text embeddings. |
 | [`udacity/`](udacity/) | Deep Learning and Computer Vision Nanodegrees with eight substantial projects, exported reports, trained weights, and completion certificates. |
 | [`datacamp/`](datacamp/) | Course notes and certificates for Python, PyTorch, image processing, MLOps, SQL, NoSQL, Dask, testing, packaging, Git, and shell tools. |
+| [`NamasteSQL/`](NamasteSQL/) | SQL courses covering basic DDL/DML, filters, joins, subqueries, CTEs, window functions, and database indexes, plus a portfolio project. |
 | [`datascience_Cheat_Sheets/`](datascience_Cheat_Sheets/) | Quick references for Python, NumPy, pandas, SciPy, Matplotlib, scikit-learn, PyTorch, conda, and Git. |
 | [`others/`](others/) | Additional workshop material. |
 
-The archive currently contains about 718 files (approximately 1.1 GB), including 142 Jupyter notebooks and 169 PDFs. Large datasets, checkpoints, generated output, and exported HTML/PDF versions are retained where they formed part of the original coursework.
+The archive currently contains about 869 files (approximately 1.1 GB), including 167 Jupyter notebooks and 169 PDFs. Large datasets, checkpoints, generated output, and exported HTML/PDF versions are retained where they formed part of the original coursework.
 
 ## Course catalog
 
@@ -38,6 +39,11 @@ The archive currently contains about 718 files (approximately 1.1 GB), including
 - [LangChain: Chat with Your Data](DeepLearning.AI/DeepLearning.AI-LangChain-Chat-with-Your-Data/)
 - [Finetuning Large Language Models](DeepLearning.AI/DeepLearning.AI-Finetuning-Large-Language-Models/)
 - [Pretraining LLMs](DeepLearning.AI/DeepLearning.AI-Pretraining-LLMs/)
+- [Attention in Transformers](DeepLearning.AI/DeepLearning.AI-Attention-In-Transformers/): coding self-attention, multi-query attention, and key-value caching in PyTorch.
+- [Evaluating and Debugging Generative AI](DeepLearning.AI/DeepLearning.AI-Evaluating-And-Debugging-Generative-AI/): tracking, visualizing, and debugging generative models (diffusion, LLMs) using Weights & Biases (W&B).
+- [Long-Term Agentic Memory with LangGraph](DeepLearning.AI/DeepLearning.AI-Long-Term-Agentic-Memory-With-LangGraph/): building agentic workflows (e.g., email assistants) with persistent, multi-layered memory structures.
+- [Pydantic for LLM Workflows](DeepLearning.AI/DeepLearning.AI-Pydantic-for-LLM-Workflows/): data validation, field constraints, optional inputs, and structuring outputs for generative AI pipelines.
+- [Understanding and Applying Text Embeddings](DeepLearning.AI/DeepLearning.AI-Understanding-And-Applying-Text-Embeddings/): generating embeddings, visualizing, and performing semantic search and classification.
 
 ### Udacity Nanodegrees
 
@@ -65,6 +71,10 @@ The archive currently contains about 718 files (approximately 1.1 GB), including
 - [Parallel Programming with Dask](datacamp/Parallel%20Programming%20With%20Dask%20in%20Python/).
 
 Most DataCamp directories contain chapter PDFs rather than executable source code.
+
+### NamasteSQL
+
+- [NamasteSQL](NamasteSQL/): Relational database fundamentals, basic DDL/DML/DQL, sorting, filters, aggregations, self-joins, date/string functions, subqueries, CTEs, window analytical functions, recursive queries, stored procedures, custom functions, database indexes, and a portfolio project on credit card transaction analysis.
 
 ## Running the notebooks
 
