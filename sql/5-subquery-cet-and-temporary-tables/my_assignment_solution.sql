@@ -228,7 +228,8 @@ WHERE us.units_sold = hsp.highest_selling;
 -- team_name, no_of_matches_played , no_of_wins , no_of_losses
 
 -- Using CTE
-WITH all_teams AS -- In this table, we create all teams list such that every team has one row per match played
+-- In this table, we create all teams list such that every team has one row per match played
+WITH all_teams AS 
 (
     SELECT
         Team_1 as team_name,
@@ -240,6 +241,7 @@ WITH all_teams AS -- In this table, we create all teams list such that every tea
         Winner
     FROM icc_world_cup
 )
+
 SELECT
     team_name,
     COUNT(*) AS no_of_matches_played,

@@ -271,14 +271,15 @@ SELECT
 FROM rankedCategoryQuartelySales
 WHERE rnk <= 3
 
--- 10 you have 2 tables where you have designation of each employee in 2020 and 2021
+-- 10. you have 2 tables where you have designation of each employee in 2020 and 2021
 -- write a query to find the change in employee status . Expected output:
 -- emp_id, comment
 -- 1 , promoted 
 -- 3 , promoted
 -- 4 , resigned
 -- 5 , new employee
--- Assume that there demotion policy is not there in the company. so an employee can either be promoted , resigned or new hire
+-- Assume that there demotion policy is not there in the company. so an employee can either be promoted , resigned or new hire 
+--(GOOD QUESTION)
 WITH employeeDisgnationChanges AS
 (
     SELECT
