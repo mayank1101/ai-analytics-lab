@@ -1,0 +1,35 @@
+select * from raw.cities;
+--customer_dim
+create table stg_customers as 
+select cus.id as customer_id, cus.customer_name , cus.username,cus.segment ,p.postal_code, c.city,c.state,c.region,country 
+from raw.pincodes p
+inner join raw.cities c on p.city_id=c.id
+inner join raw.customers cus on cus.pincode_id=p.id
+;
+
+create table stg_products as 
+select p.id as product_id , p.product_name, p.price, s.sub_category, s.category 
+from raw.products p
+inner join raw.subcategories s on p.sub_category_id=s.id
+
+select * from stg_customers;
+
+create table stg_orders as 
+select o.order_id,o.order_number,o.order_date, cd.customer_key,o.discount, pd.product_key,oi.quantity,oi.sales 
+from raw.orders o
+inner join raw.order_items oi on o.order_id=oi.order_id
+inner join dw.product_dim pd on pd.product_id=oi.product_id and pd.end_date='9999-12-31'
+inner join dw.customer_dim cd on cd.customer_id=o.customer_id
+
+select * from stg_orders;
+
+finace -> customer_id ->1
+marketing , customer_id -> 1
+
+
+
+
+
+
+
+
